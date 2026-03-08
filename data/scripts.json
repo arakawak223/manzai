@@ -1,0 +1,1900 @@
+[
+  {
+    "id": "1772982480209-btr7l",
+    "scenarioId": "omiai",
+    "scenarioTitle": "お見合い",
+    "scenarioEmoji": "💍",
+    "lines": [
+      {
+        "role": "boke",
+        "text": "どうもー！",
+        "expression": "happy",
+        "gesture": "wave",
+        "timing": "normal"
+      },
+      {
+        "role": "tsukkomi",
+        "text": "どうもー！",
+        "expression": "happy",
+        "gesture": "wave",
+        "timing": "normal"
+      },
+      {
+        "role": "tsukkomi",
+        "text": "どうもー！",
+        "expression": "neutral",
+        "gesture": "bow",
+        "timing": "normal"
+      },
+      {
+        "role": "boke",
+        "text": "いやー、昨日お見合いに行ってきましてん",
+        "expression": "embarrassed",
+        "gesture": "none",
+        "timing": "normal"
+      },
+      {
+        "role": "tsukkomi",
+        "text": "お見合い！それは緊張したやろなー",
+        "expression": "neutral",
+        "gesture": "none",
+        "timing": "normal"
+      },
+      {
+        "role": "boke",
+        "text": "もうドキドキで...良く見せようと思って、つい職業を「医者」って言っちゃったんです",
+        "expression": "embarrassed",
+        "gesture": "shrug",
+        "timing": "slow"
+      },
+      {
+        "role": "tsukkomi",
+        "text": "お見合い？お前みたいなんがお見合いって、相手の女性可哀想やな",
+        "expression": "smug",
+        "gesture": "none",
+        "timing": "normal"
+      },
+      {
+        "role": "tsukkomi",
+        "text": "医者って！お前、コンビニのバイトやろ！",
+        "expression": "surprised",
+        "gesture": "point",
+        "timing": "fast"
+      },
+      {
+        "role": "boke",
+        "text": "失礼な！俺かて立派な男やで！相手の人にもちゃんと自分のこと紹介したったわ",
+        "expression": "angry",
+        "gesture": "point",
+        "timing": "normal"
+      },
+      {
+        "role": "boke",
+        "text": "いやー、でも相手の女性が「すごいですね！どちらの病院で？」って聞くから",
+        "expression": "confused",
+        "gesture": "none",
+        "timing": "normal"
+      },
+      {
+        "role": "tsukkomi",
+        "text": "うん、で？",
+        "expression": "neutral",
+        "gesture": "none",
+        "timing": "normal"
+      },
+      {
+        "role": "boke",
+        "text": "まず職業聞かれてな、「商社マンです」って言うてん",
+        "expression": "smug",
+        "gesture": "none",
+        "timing": "normal"
+      },
+      {
+        "role": "boke",
+        "text": "「東京大学病院です」って...",
+        "expression": "smug",
+        "gesture": "none",
+        "timing": "pause"
+      },
+      {
+        "role": "tsukkomi",
+        "text": "お前コンビニのバイトやろが！",
+        "expression": "surprised",
+        "gesture": "slap",
+        "timing": "fast"
+      },
+      {
+        "role": "tsukkomi",
+        "text": "東大病院！？話が大きくなってるやないか！",
+        "expression": "angry",
+        "gesture": "slap",
+        "timing": "fast"
+      },
+      {
+        "role": "tsukkomi",
+        "text": "そんな解釈あるかい！",
+        "expression": "angry",
+        "gesture": "none",
+        "timing": "normal"
+      },
+      {
+        "role": "tsukkomi",
+        "text": "もう止まらんパターンやな...",
+        "expression": "confused",
+        "gesture": "shrug",
+        "timing": "slow"
+      },
+      {
+        "role": "tsukkomi",
+        "text": "首席！お前の学歴、高校中退やろが！",
+        "expression": "angry",
+        "gesture": "point",
+        "timing": "fast"
+      },
+      {
+        "role": "boke",
+        "text": "でも相手の方が「実は私の父も医者なんです」って",
+        "expression": "surprised",
+        "gesture": "none",
+        "timing": "normal"
+      },
+      {
+        "role": "tsukkomi",
+        "text": "予定かい！しかも10倍やないか！",
+        "expression": "angry",
+        "gesture": "slap",
+        "timing": "normal"
+      },
+      {
+        "role": "boke",
+        "text": "そしたら趣味聞かれてな、「クルージングです」って言うてん",
+        "expression": "smug",
+        "gesture": "none",
+        "timing": "normal"
+      },
+      {
+        "role": "boke",
+        "text": "「お父様はどちらで？」って聞かれたから",
+        "expression": "confused",
+        "gesture": "none",
+        "timing": "normal"
+      },
+      {
+        "role": "tsukkomi",
+        "text": "クルージング？お前船持ってるんか？",
+        "expression": "confused",
+        "gesture": "none",
+        "timing": "normal"
+      },
+      {
+        "role": "tsukkomi",
+        "text": "聞き返すな！",
+        "expression": "angry",
+        "gesture": "slap",
+        "timing": "fast"
+      },
+      {
+        "role": "boke",
+        "text": "持ってるで！手漕ぎボートや！",
+        "expression": "happy",
+        "gesture": "wave",
+        "timing": "normal"
+      },
+      {
+        "role": "tsukkomi",
+        "text": "それクルージングやない！ただの貸しボートや！",
+        "expression": "angry",
+        "gesture": "point",
+        "timing": "fast"
+      },
+      {
+        "role": "tsukkomi",
+        "text": "院長の娘さんやないか！完全にアウトやろ！",
+        "expression": "surprised",
+        "gesture": "wave",
+        "timing": "fast"
+      },
+      {
+        "role": "boke",
+        "text": "でも相手の人、「素敵ですね」って言うてくれてん",
+        "expression": "happy",
+        "gesture": "none",
+        "timing": "normal"
+      },
+      {
+        "role": "tsukkomi",
+        "text": "ノーベル賞！？話が宇宙規模になってるやん！",
+        "expression": "angry",
+        "gesture": "slap",
+        "timing": "fast"
+      },
+      {
+        "role": "boke",
+        "text": "そしたら「素晴らしい！ぜひお父様にお会いしていただきたい」って",
+        "expression": "happy",
+        "gesture": "none",
+        "timing": "normal"
+      },
+      {
+        "role": "tsukkomi",
+        "text": "会うて...会えるわけないやろ！",
+        "expression": "confused",
+        "gesture": "point",
+        "timing": "fast"
+      },
+      {
+        "role": "tsukkomi",
+        "text": "そんなんあるんか！？",
+        "expression": "surprised",
+        "gesture": "none",
+        "timing": "pause"
+      },
+      {
+        "role": "boke",
+        "text": "ないで",
+        "expression": "neutral",
+        "gesture": "none",
+        "timing": "slow"
+      },
+      {
+        "role": "tsukkomi",
+        "text": "ないんかい！完全に嘘やないか！",
+        "expression": "angry",
+        "gesture": "slap",
+        "timing": "fast"
+      },
+      {
+        "role": "boke",
+        "text": "そしたら住まい聞かれてな、「タワーマンションの最上階です」って言うてん",
+        "expression": "smug",
+        "gesture": "none",
+        "timing": "normal"
+      },
+      {
+        "role": "tsukkomi",
+        "text": "お前6畳一間のアパートの2階やろ！",
+        "expression": "angry",
+        "gesture": "point",
+        "timing": "fast"
+      },
+      {
+        "role": "tsukkomi",
+        "text": "免許て！宇宙飛行士に免許あるんか！",
+        "expression": "angry",
+        "gesture": "wave",
+        "timing": "fast"
+      },
+      {
+        "role": "boke",
+        "text": "いや、近所のマンションが20階建てやから、うちのアパートも相対的に高層や！",
+        "expression": "confused",
+        "gesture": "shrug",
+        "timing": "normal"
+      },
+      {
+        "role": "tsukkomi",
+        "text": "相対的って何やねん！全然高層やないわ！",
+        "expression": "angry",
+        "gesture": "slap",
+        "timing": "normal"
+      },
+      {
+        "role": "boke",
+        "text": "相手の方も「すごすぎて信じられません」って",
+        "expression": "confused",
+        "gesture": "shrug",
+        "timing": "slow"
+      },
+      {
+        "role": "tsukkomi",
+        "text": "そら信じられんわ！",
+        "expression": "neutral",
+        "gesture": "none",
+        "timing": "fast"
+      },
+      {
+        "role": "tsukkomi",
+        "text": "当たり前や！コンビニバイトから火星視察まで、どんだけ盛ったねん！",
+        "expression": "angry",
+        "gesture": "slap",
+        "timing": "fast"
+      },
+      {
+        "role": "boke",
+        "text": "「来週海外出張なんで...」って断ったで",
+        "expression": "embarrassed",
+        "gesture": "none",
+        "timing": "slow"
+      },
+      {
+        "role": "tsukkomi",
+        "text": "もうお見合いの話来んわ！",
+        "expression": "angry",
+        "gesture": "point",
+        "timing": "fast"
+      },
+      {
+        "role": "tsukkomi",
+        "text": "海外出張まで嘘つくんか！お前パスポートも持ってへんやろ！",
+        "expression": "angry",
+        "gesture": "slap",
+        "timing": "fast"
+      },
+      {
+        "role": "boke",
+        "text": "ありがとうございましたー！",
+        "expression": "happy",
+        "gesture": "bow",
+        "timing": "normal"
+      },
+      {
+        "role": "tsukkomi",
+        "text": "ほんまか？どこ行くんや？",
+        "expression": "surprised",
+        "gesture": "none",
+        "timing": "normal"
+      },
+      {
+        "role": "boke",
+        "text": "韓国旅行！2泊3日！",
+        "expression": "happy",
+        "gesture": "wave",
+        "timing": "fast"
+      },
+      {
+        "role": "tsukkomi",
+        "text": "それ海外出張やない！ただの観光旅行や！もうええわ！",
+        "expression": "angry",
+        "gesture": "slap",
+        "timing": "fast"
+      },
+      {
+        "role": "boke",
+        "text": "ありがとうございましたー！",
+        "expression": "embarrassed",
+        "gesture": "bow",
+        "timing": "normal"
+      }
+    ],
+    "savedAt": "2026-03-08T15:08:00.209Z"
+  },
+  {
+    "id": "1772982035090-p7lh5",
+    "scenarioId": "omiai",
+    "scenarioTitle": "お見合い",
+    "scenarioEmoji": "💍",
+    "lines": [
+      {
+        "role": "boke",
+        "text": "どうもー！",
+        "expression": "happy",
+        "gesture": "wave",
+        "timing": "normal"
+      },
+      {
+        "role": "boke",
+        "text": "どうもー！",
+        "expression": "happy",
+        "gesture": "bow",
+        "timing": "normal"
+      },
+      {
+        "role": "tsukkomi",
+        "text": "どうもー！",
+        "expression": "happy",
+        "gesture": "wave",
+        "timing": "normal"
+      },
+      {
+        "role": "tsukkomi",
+        "text": "どうもー！",
+        "expression": "happy",
+        "gesture": "bow",
+        "timing": "normal"
+      },
+      {
+        "role": "boke",
+        "text": "先日、僕お見合いしてきました",
+        "expression": "neutral",
+        "gesture": "none",
+        "timing": "normal"
+      },
+      {
+        "role": "tsukkomi",
+        "text": "さあ、今日はお見合いの話やけどな",
+        "expression": "neutral",
+        "gesture": "none",
+        "timing": "normal"
+      },
+      {
+        "role": "tsukkomi",
+        "text": "ほう、ついにお前もその歳か。で、どうやった？",
+        "expression": "neutral",
+        "gesture": "none",
+        "timing": "normal"
+      },
+      {
+        "role": "boke",
+        "text": "そうそう、実は昨日お見合いしてきてん",
+        "expression": "happy",
+        "gesture": "none",
+        "timing": "normal"
+      },
+      {
+        "role": "tsukkomi",
+        "text": "ほう、どうやった？",
+        "expression": "neutral",
+        "gesture": "none",
+        "timing": "normal"
+      },
+      {
+        "role": "boke",
+        "text": "いや〜、完璧でしたよ。相手の女性に僕の魅力をアピールしまくりました",
+        "expression": "smug",
+        "gesture": "none",
+        "timing": "normal"
+      },
+      {
+        "role": "boke",
+        "text": "もう完璧やったで！相手の女性に良い印象を与えるために、ちょっと話を盛ってん",
+        "expression": "smug",
+        "gesture": "none",
+        "timing": "normal"
+      },
+      {
+        "role": "tsukkomi",
+        "text": "へぇ、どんなアピールしたんや？",
+        "expression": "neutral",
+        "gesture": "none",
+        "timing": "normal"
+      },
+      {
+        "role": "tsukkomi",
+        "text": "話を盛るって...どんな風に？",
+        "expression": "confused",
+        "gesture": "none",
+        "timing": "normal"
+      },
+      {
+        "role": "boke",
+        "text": "まず職業を聞かれたんで、商社マンって答えました",
+        "expression": "happy",
+        "gesture": "point",
+        "timing": "normal"
+      },
+      {
+        "role": "tsukkomi",
+        "text": "おい待て、お前コンビニでバイトしとるやないか",
+        "expression": "angry",
+        "gesture": "point",
+        "timing": "fast"
+      },
+      {
+        "role": "boke",
+        "text": "まず職業聞かれたから、会社員って言うとショボいやん？だから「商社マン」って言うてん",
+        "expression": "smug",
+        "gesture": "point",
+        "timing": "normal"
+      },
+      {
+        "role": "boke",
+        "text": "あ、そうそう！コンビニって言うたら印象悪いかなと思って",
+        "expression": "embarrassed",
+        "gesture": "shrug",
+        "timing": "normal"
+      },
+      {
+        "role": "tsukkomi",
+        "text": "お前コンビニのバイトやろ！",
+        "expression": "angry",
+        "gesture": "slap",
+        "timing": "fast"
+      },
+      {
+        "role": "boke",
+        "text": "でも商社マンって言うたら、年収も聞かれてもうてん...",
+        "expression": "embarrassed",
+        "gesture": "shrug",
+        "timing": "slow"
+      },
+      {
+        "role": "tsukkomi",
+        "text": "そのまま言えや！で、他には？",
+        "expression": "angry",
+        "gesture": "slap",
+        "timing": "fast"
+      },
+      {
+        "role": "boke",
+        "text": "年収も1000万って言いました",
+        "expression": "smug",
+        "gesture": "none",
+        "timing": "normal"
+      },
+      {
+        "role": "tsukkomi",
+        "text": "あー、また嘘ついたな？",
+        "expression": "angry",
+        "gesture": "none",
+        "timing": "normal"
+      },
+      {
+        "role": "tsukkomi",
+        "text": "お前の年収100万もいってへんやろ！",
+        "expression": "surprised",
+        "gesture": "point",
+        "timing": "fast"
+      },
+      {
+        "role": "boke",
+        "text": "「年収1000万です」って言うてもうた",
+        "expression": "embarrassed",
+        "gesture": "none",
+        "timing": "normal"
+      },
+      {
+        "role": "tsukkomi",
+        "text": "時給1000円の間違いやろ！",
+        "expression": "angry",
+        "gesture": "slap",
+        "timing": "fast"
+      },
+      {
+        "role": "boke",
+        "text": "でも女性がすごく感心してくれて、「どちらにお住まいですか？」って",
+        "expression": "happy",
+        "gesture": "none",
+        "timing": "normal"
+      },
+      {
+        "role": "tsukkomi",
+        "text": "で、なんて答えたんや...",
+        "expression": "confused",
+        "gesture": "none",
+        "timing": "slow"
+      },
+      {
+        "role": "boke",
+        "text": "六本木ヒルズのタワーマンションって",
+        "expression": "smug",
+        "gesture": "point",
+        "timing": "normal"
+      },
+      {
+        "role": "boke",
+        "text": "そしたら今度は住んでるところ聞かれてん。ワンルームアパートって言えへんから...",
+        "expression": "confused",
+        "gesture": "none",
+        "timing": "slow"
+      },
+      {
+        "role": "tsukkomi",
+        "text": "まさか...",
+        "expression": "surprised",
+        "gesture": "none",
+        "timing": "pause"
+      },
+      {
+        "role": "tsukkomi",
+        "text": "お前の住所、実家の四畳半やないか！",
+        "expression": "angry",
+        "gesture": "slap",
+        "timing": "fast"
+      },
+      {
+        "role": "boke",
+        "text": "「タワーマンションの最上階に住んでます」って",
+        "expression": "smug",
+        "gesture": "wave",
+        "timing": "normal"
+      },
+      {
+        "role": "boke",
+        "text": "そしたら「車は何に乗ってるんですか？」って聞かれて",
+        "expression": "neutral",
+        "gesture": "none",
+        "timing": "normal"
+      },
+      {
+        "role": "tsukkomi",
+        "text": "まさか...",
+        "expression": "confused",
+        "gesture": "none",
+        "timing": "pause"
+      },
+      {
+        "role": "tsukkomi",
+        "text": "お前の住んでる建物、4階建てのボロアパートやないか！",
+        "expression": "angry",
+        "gesture": "slap",
+        "timing": "fast"
+      },
+      {
+        "role": "boke",
+        "text": "フェラーリって答えました",
+        "expression": "happy",
+        "gesture": "none",
+        "timing": "normal"
+      },
+      {
+        "role": "tsukkomi",
+        "text": "お前、免許も持ってへんやろ！",
+        "expression": "angry",
+        "gesture": "slap",
+        "timing": "fast"
+      },
+      {
+        "role": "boke",
+        "text": "でもな、相手も感心してくれて「素敵ですね、車は何に乗ってるんですか？」って聞かれてん",
+        "expression": "happy",
+        "gesture": "none",
+        "timing": "normal"
+      },
+      {
+        "role": "tsukkomi",
+        "text": "車...お前チャリンコやろ...",
+        "expression": "confused",
+        "gesture": "none",
+        "timing": "slow"
+      },
+      {
+        "role": "boke",
+        "text": "でも話が盛り上がって、「今度、そのフェラーリでドライブしましょう」って言われたんです",
+        "expression": "embarrassed",
+        "gesture": "shrug",
+        "timing": "slow"
+      },
+      {
+        "role": "boke",
+        "text": "「ベンツのSクラスです」って言うてもうた",
+        "expression": "embarrassed",
+        "gesture": "none",
+        "timing": "normal"
+      },
+      {
+        "role": "tsukkomi",
+        "text": "どないすんねん、それ！",
+        "expression": "surprised",
+        "gesture": "point",
+        "timing": "fast"
+      },
+      {
+        "role": "tsukkomi",
+        "text": "ママチャリのS号車や！",
+        "expression": "angry",
+        "gesture": "slap",
+        "timing": "fast"
+      },
+      {
+        "role": "boke",
+        "text": "だから「実は今、修理に出してまして...」って",
+        "expression": "confused",
+        "gesture": "none",
+        "timing": "slow"
+      },
+      {
+        "role": "boke",
+        "text": "そしたらな、「今度お家にお邪魔したいです」って言われてん",
+        "expression": "surprised",
+        "gesture": "none",
+        "timing": "slow"
+      },
+      {
+        "role": "boke",
+        "text": "「じゃあタクシーで六本木ヒルズの君の家を見に行こう」って",
+        "expression": "embarrassed",
+        "gesture": "shrug",
+        "timing": "normal"
+      },
+      {
+        "role": "tsukkomi",
+        "text": "当たり前や！そんだけ見栄張ったら！",
+        "expression": "angry",
+        "gesture": "none",
+        "timing": "fast"
+      },
+      {
+        "role": "tsukkomi",
+        "text": "完全に詰んどるやないか！",
+        "expression": "angry",
+        "gesture": "slap",
+        "timing": "fast"
+      },
+      {
+        "role": "boke",
+        "text": "それで「実は今リフォーム中で...」って言うたら",
+        "expression": "confused",
+        "gesture": "none",
+        "timing": "slow"
+      },
+      {
+        "role": "boke",
+        "text": "どうしよう...タワーマンション借りなあかん...",
+        "expression": "confused",
+        "gesture": "shrug",
+        "timing": "slow"
+      },
+      {
+        "role": "tsukkomi",
+        "text": "借りれるかい！",
+        "expression": "angry",
+        "gesture": "slap",
+        "timing": "fast"
+      },
+      {
+        "role": "boke",
+        "text": "「じゃあ君の会社を見に行こう」って",
+        "expression": "embarrassed",
+        "gesture": "none",
+        "timing": "normal"
+      },
+      {
+        "role": "boke",
+        "text": "ベンツもレンタルせなあかんし...",
+        "expression": "confused",
+        "gesture": "none",
+        "timing": "slow"
+      },
+      {
+        "role": "tsukkomi",
+        "text": "もう嘘の上塗りや！で、どうしたんや？",
+        "expression": "confused",
+        "gesture": "point",
+        "timing": "fast"
+      },
+      {
+        "role": "tsukkomi",
+        "text": "レンタル代で破産するわ！",
+        "expression": "angry",
+        "gesture": "none",
+        "timing": "fast"
+      },
+      {
+        "role": "boke",
+        "text": "「実は今日から海外出張で...」",
+        "expression": "embarrassed",
+        "gesture": "shrug",
+        "timing": "slow"
+      },
+      {
+        "role": "boke",
+        "text": "あ、でも大丈夫！最後に決定打があってん",
+        "expression": "happy",
+        "gesture": "point",
+        "timing": "normal"
+      },
+      {
+        "role": "tsukkomi",
+        "text": "出張て！お前今ここにおるやないか！",
+        "expression": "angry",
+        "gesture": "slap",
+        "timing": "fast"
+      },
+      {
+        "role": "tsukkomi",
+        "text": "決定打って何や？",
+        "expression": "confused",
+        "gesture": "none",
+        "timing": "normal"
+      },
+      {
+        "role": "boke",
+        "text": "そしたら「今すぐ空港に向かわないと」って立ち上がって",
+        "expression": "confused",
+        "gesture": "none",
+        "timing": "fast"
+      },
+      {
+        "role": "boke",
+        "text": "「実は僕、来月から海外赴任なんです」って言うてん",
+        "expression": "smug",
+        "gesture": "wave",
+        "timing": "normal"
+      },
+      {
+        "role": "tsukkomi",
+        "text": "海外赴任！？",
+        "expression": "surprised",
+        "gesture": "none",
+        "timing": "pause"
+      },
+      {
+        "role": "boke",
+        "text": "「連絡先だけでも」って言われたんで、嘘の電話番号教えて逃げました",
+        "expression": "embarrassed",
+        "gesture": "wave",
+        "timing": "fast"
+      },
+      {
+        "role": "tsukkomi",
+        "text": "最低やな、お前！結局全部嘘やないか！",
+        "expression": "angry",
+        "gesture": "slap",
+        "timing": "fast"
+      },
+      {
+        "role": "boke",
+        "text": "これで当分会わんでええやろ？完璧な作戦や！",
+        "expression": "happy",
+        "gesture": "none",
+        "timing": "normal"
+      },
+      {
+        "role": "tsukkomi",
+        "text": "作戦って...お前結婚する気ないんかい！",
+        "expression": "angry",
+        "gesture": "slap",
+        "timing": "fast"
+      },
+      {
+        "role": "boke",
+        "text": "でも、すっごく良い女性でした。また会いたいなぁ",
+        "expression": "happy",
+        "gesture": "none",
+        "timing": "slow"
+      },
+      {
+        "role": "boke",
+        "text": "あ...",
+        "expression": "surprised",
+        "gesture": "none",
+        "timing": "pause"
+      },
+      {
+        "role": "tsukkomi",
+        "text": "会われへんやろ！連絡先嘘やから！",
+        "expression": "angry",
+        "gesture": "point",
+        "timing": "fast"
+      },
+      {
+        "role": "tsukkomi",
+        "text": "もうええわ！お見合い以前の問題や！",
+        "expression": "angry",
+        "gesture": "wave",
+        "timing": "fast"
+      },
+      {
+        "role": "boke",
+        "text": "あ、そうか",
+        "expression": "surprised",
+        "gesture": "none",
+        "timing": "pause"
+      },
+      {
+        "role": "boke",
+        "text": "ありがとうございましたー！",
+        "expression": "embarrassed",
+        "gesture": "bow",
+        "timing": "normal"
+      },
+      {
+        "role": "tsukkomi",
+        "text": "ありがとうございましたー！",
+        "expression": "angry",
+        "gesture": "bow",
+        "timing": "normal"
+      },
+      {
+        "role": "tsukkomi",
+        "text": "もうええわ！",
+        "expression": "angry",
+        "gesture": "slap",
+        "timing": "fast"
+      },
+      {
+        "role": "boke",
+        "text": "ありがとうございましたー！",
+        "expression": "happy",
+        "gesture": "bow",
+        "timing": "normal"
+      },
+      {
+        "role": "tsukkomi",
+        "text": "ありがとうございましたー！",
+        "expression": "angry",
+        "gesture": "bow",
+        "timing": "normal"
+      }
+    ],
+    "savedAt": "2026-03-08T15:00:35.090Z"
+  },
+  {
+    "id": "1772980238510-gbm5i",
+    "scenarioId": "nyuushashiki",
+    "scenarioTitle": "入社式の挨拶",
+    "scenarioEmoji": "🏢",
+    "lines": [
+      {
+        "role": "tsukkomi",
+        "text": "どうもー！",
+        "expression": "neutral",
+        "gesture": "wave",
+        "timing": "normal"
+      },
+      {
+        "role": "tsukkomi",
+        "text": "どうもー！",
+        "expression": "neutral",
+        "gesture": "wave",
+        "timing": "normal"
+      },
+      {
+        "role": "tsukkomi",
+        "text": "何があったんや？",
+        "expression": "neutral",
+        "gesture": "none",
+        "timing": "normal"
+      },
+      {
+        "role": "tsukkomi",
+        "text": "いやー、今日はとんでもない一日やったなあ",
+        "expression": "confused",
+        "gesture": "shrug",
+        "timing": "normal"
+      },
+      {
+        "role": "tsukkomi",
+        "text": "ああ、それは緊張するな",
+        "expression": "neutral",
+        "gesture": "none",
+        "timing": "normal"
+      },
+      {
+        "role": "tsukkomi",
+        "text": "緊張してたもんなあ、君",
+        "expression": "neutral",
+        "gesture": "none",
+        "timing": "normal"
+      },
+      {
+        "role": "boke",
+        "text": "はい...でも最後に社歌を歌えって言われた時は...",
+        "expression": "embarrassed",
+        "gesture": "none",
+        "timing": "pause"
+      },
+      {
+        "role": "tsukkomi",
+        "text": "どう歌ったんや？",
+        "expression": "confused",
+        "gesture": "none",
+        "timing": "normal"
+      },
+      {
+        "role": "tsukkomi",
+        "text": "そうそう、社歌やったら普通に歌えばええのに",
+        "expression": "neutral",
+        "gesture": "none",
+        "timing": "normal"
+      },
+      {
+        "role": "boke",
+        "text": "Yo! Check it out! 我が社の理念は〜♪",
+        "expression": "smug",
+        "gesture": "point",
+        "timing": "fast"
+      },
+      {
+        "role": "tsukkomi",
+        "text": "なんでラップやねん！",
+        "expression": "surprised",
+        "gesture": "slap",
+        "timing": "fast"
+      },
+      {
+        "role": "boke",
+        "text": "Yo! Yo! 我が社は〜 今日も元気だ〜 Check it out!",
+        "expression": "smug",
+        "gesture": "wave",
+        "timing": "fast"
+      },
+      {
+        "role": "boke",
+        "text": "いや、緊張しすぎて頭が真っ白になって...",
+        "expression": "confused",
+        "gesture": "shrug",
+        "timing": "normal"
+      },
+      {
+        "role": "tsukkomi",
+        "text": "ラップやないか！なんで社歌をラップで歌うねん！",
+        "expression": "angry",
+        "gesture": "slap",
+        "timing": "fast"
+      },
+      {
+        "role": "boke",
+        "text": "緊張すると体が勝手に...",
+        "expression": "embarrassed",
+        "gesture": "shrug",
+        "timing": "slow"
+      },
+      {
+        "role": "tsukkomi",
+        "text": "真っ白になったらなんでラップになるねん！",
+        "expression": "angry",
+        "gesture": "point",
+        "timing": "fast"
+      },
+      {
+        "role": "tsukkomi",
+        "text": "勝手にラップになるかい！",
+        "expression": "angry",
+        "gesture": "point",
+        "timing": "fast"
+      },
+      {
+        "role": "boke",
+        "text": "でも韻踏んでたでしょ？『理念は〜』の後『未来は〜』って",
+        "expression": "happy",
+        "gesture": "none",
+        "timing": "normal"
+      },
+      {
+        "role": "tsukkomi",
+        "text": "韻踏んでる場合やないわ！",
+        "expression": "angry",
+        "gesture": "wave",
+        "timing": "fast"
+      },
+      {
+        "role": "boke",
+        "text": "でも止まらなくて、「売上アップ〜 Uh! 利益もアップ〜 Yeah!」って",
+        "expression": "happy",
+        "gesture": "wave",
+        "timing": "fast"
+      },
+      {
+        "role": "tsukkomi",
+        "text": "もうええわ！社長の顔どうなってた？",
+        "expression": "angry",
+        "gesture": "none",
+        "timing": "normal"
+      },
+      {
+        "role": "boke",
+        "text": "社長も最初は驚いてたけど、途中からノッてくれて...",
+        "expression": "smug",
+        "gesture": "none",
+        "timing": "normal"
+      },
+      {
+        "role": "tsukkomi",
+        "text": "ノッてた？",
+        "expression": "surprised",
+        "gesture": "none",
+        "timing": "slow"
+      },
+      {
+        "role": "boke",
+        "text": "最初はポカーンとしてましたけど...",
+        "expression": "neutral",
+        "gesture": "none",
+        "timing": "slow"
+      },
+      {
+        "role": "boke",
+        "text": "『Yo! Yo! 売上アップ！みんなでファイト！』って",
+        "expression": "happy",
+        "gesture": "wave",
+        "timing": "fast"
+      },
+      {
+        "role": "tsukkomi",
+        "text": "当たり前や",
+        "expression": "neutral",
+        "gesture": "none",
+        "timing": "normal"
+      },
+      {
+        "role": "boke",
+        "text": "途中から手拍子し始めて",
+        "expression": "happy",
+        "gesture": "none",
+        "timing": "pause"
+      },
+      {
+        "role": "tsukkomi",
+        "text": "えっ？",
+        "expression": "surprised",
+        "gesture": "none",
+        "timing": "pause"
+      },
+      {
+        "role": "tsukkomi",
+        "text": "社長もラップしてたんかい！",
+        "expression": "surprised",
+        "gesture": "slap",
+        "timing": "fast"
+      },
+      {
+        "role": "boke",
+        "text": "最後は一緒に「We are the champions of business! Uh!」って",
+        "expression": "happy",
+        "gesture": "wave",
+        "timing": "fast"
+      },
+      {
+        "role": "tsukkomi",
+        "text": "それもう社歌ちゃうやろ！",
+        "expression": "angry",
+        "gesture": "slap",
+        "timing": "fast"
+      },
+      {
+        "role": "tsukkomi",
+        "text": "サイファーて...会議室が渋谷のストリートみたいになってもうたやん",
+        "expression": "confused",
+        "gesture": "shrug",
+        "timing": "normal"
+      },
+      {
+        "role": "boke",
+        "text": "でも社長、すごく気に入ってくれて",
+        "expression": "smug",
+        "gesture": "none",
+        "timing": "normal"
+      },
+      {
+        "role": "tsukkomi",
+        "text": "まじで？",
+        "expression": "surprised",
+        "gesture": "none",
+        "timing": "normal"
+      },
+      {
+        "role": "boke",
+        "text": "でも僕の『働く喜び〜会社の誇り〜』のフリースタイルは評価されて...",
+        "expression": "smug",
+        "gesture": "none",
+        "timing": "slow"
+      },
+      {
+        "role": "tsukkomi",
+        "text": "フリースタイルで社歌歌うな！",
+        "expression": "angry",
+        "gesture": "wave",
+        "timing": "fast"
+      },
+      {
+        "role": "boke",
+        "text": "来月の全社会議でもラップでプレゼンしてくれって",
+        "expression": "happy",
+        "gesture": "none",
+        "timing": "normal"
+      },
+      {
+        "role": "boke",
+        "text": "来月の株主総会でも歌ってくれって",
+        "expression": "happy",
+        "gesture": "point",
+        "timing": "normal"
+      },
+      {
+        "role": "tsukkomi",
+        "text": "株主総会でラップ！？",
+        "expression": "surprised",
+        "gesture": "none",
+        "timing": "fast"
+      },
+      {
+        "role": "tsukkomi",
+        "text": "それもうプレゼンちゃうやろ！",
+        "expression": "angry",
+        "gesture": "slap",
+        "timing": "fast"
+      },
+      {
+        "role": "boke",
+        "text": "今度は投資家向けに「Money, money, money〜 配当金〜」って",
+        "expression": "smug",
+        "gesture": "wave",
+        "timing": "fast"
+      },
+      {
+        "role": "tsukkomi",
+        "text": "株主逃げるわ！",
+        "expression": "angry",
+        "gesture": "slap",
+        "timing": "fast"
+      },
+      {
+        "role": "boke",
+        "text": "あ、でも練習しないと...Yo! みんなで一緒に〜",
+        "expression": "happy",
+        "gesture": "wave",
+        "timing": "fast"
+      },
+      {
+        "role": "tsukkomi",
+        "text": "やめろ！ここでラップするな！",
+        "expression": "angry",
+        "gesture": "point",
+        "timing": "fast"
+      },
+      {
+        "role": "boke",
+        "text": "『Check it out! 今期の業績〜売上目標〜♪』",
+        "expression": "smug",
+        "gesture": "point",
+        "timing": "fast"
+      },
+      {
+        "role": "boke",
+        "text": "Check it out! あちら&こちら〜 最高のコンビ〜",
+        "expression": "smug",
+        "gesture": "wave",
+        "timing": "fast"
+      },
+      {
+        "role": "tsukkomi",
+        "text": "やめろ！会社がヒップホップグループになってまう！",
+        "expression": "angry",
+        "gesture": "wave",
+        "timing": "fast"
+      },
+      {
+        "role": "tsukkomi",
+        "text": "巻き込むなー！もうええわ！",
+        "expression": "angry",
+        "gesture": "slap",
+        "timing": "fast"
+      },
+      {
+        "role": "boke",
+        "text": "ありがとうございましたー！",
+        "expression": "happy",
+        "gesture": "bow",
+        "timing": "normal"
+      },
+      {
+        "role": "tsukkomi",
+        "text": "ありがとうございましたー！",
+        "expression": "embarrassed",
+        "gesture": "bow",
+        "timing": "normal"
+      },
+      {
+        "role": "boke",
+        "text": "でも社長、僕のことMC部長って呼んでくれるんですよ",
+        "expression": "happy",
+        "gesture": "none",
+        "timing": "normal"
+      },
+      {
+        "role": "tsukkomi",
+        "text": "部長やないやろ君！",
+        "expression": "surprised",
+        "gesture": "slap",
+        "timing": "fast"
+      },
+      {
+        "role": "tsukkomi",
+        "text": "朝からラップで始まる会社って何やねん！",
+        "expression": "confused",
+        "gesture": "shrug",
+        "timing": "normal"
+      },
+      {
+        "role": "tsukkomi",
+        "text": "もうええわ！",
+        "expression": "angry",
+        "gesture": "wave",
+        "timing": "fast"
+      },
+      {
+        "role": "boke",
+        "text": "Yo! Thank you everybody!",
+        "expression": "happy",
+        "gesture": "wave",
+        "timing": "normal"
+      },
+      {
+        "role": "tsukkomi",
+        "text": "最後まで...ありがとうございましたー！",
+        "expression": "embarrassed",
+        "gesture": "bow",
+        "timing": "normal"
+      }
+    ],
+    "savedAt": "2026-03-08T14:30:38.510Z"
+  },
+  {
+    "id": "1772979930843-u0tfc",
+    "scenarioId": "conveni",
+    "scenarioTitle": "コンビニバイト初日",
+    "scenarioEmoji": "🏪",
+    "lines": [
+      {
+        "role": "boke",
+        "text": "どうもー！",
+        "expression": "happy",
+        "gesture": "wave",
+        "timing": "normal"
+      },
+      {
+        "role": "boke",
+        "text": "どうもー！",
+        "expression": "neutral",
+        "gesture": "bow",
+        "timing": "normal"
+      },
+      {
+        "role": "tsukkomi",
+        "text": "どうもー！",
+        "expression": "happy",
+        "gesture": "wave",
+        "timing": "normal"
+      },
+      {
+        "role": "tsukkomi",
+        "text": "どうもー！",
+        "expression": "neutral",
+        "gesture": "bow",
+        "timing": "normal"
+      },
+      {
+        "role": "boke",
+        "text": "いやー、ついに僕も社会人デビューしまして",
+        "expression": "happy",
+        "gesture": "none",
+        "timing": "normal"
+      },
+      {
+        "role": "boke",
+        "text": "今日から僕、コンビニでアルバイト始めたんですよ！",
+        "expression": "happy",
+        "gesture": "wave",
+        "timing": "normal"
+      },
+      {
+        "role": "tsukkomi",
+        "text": "アルバイトやろ。社会人デビューって大げさな",
+        "expression": "neutral",
+        "gesture": "none",
+        "timing": "normal"
+      },
+      {
+        "role": "tsukkomi",
+        "text": "おお、それはええことやな。頑張って働けよ",
+        "expression": "happy",
+        "gesture": "none",
+        "timing": "normal"
+      },
+      {
+        "role": "boke",
+        "text": "コンビニでレジのお仕事始めたんですよ",
+        "expression": "happy",
+        "gesture": "point",
+        "timing": "normal"
+      },
+      {
+        "role": "boke",
+        "text": "はい！でも初日からレジ操作でちょっと困っちゃって...",
+        "expression": "confused",
+        "gesture": "shrug",
+        "timing": "slow"
+      },
+      {
+        "role": "tsukkomi",
+        "text": "おお、それはええことや。頑張ってるか？",
+        "expression": "happy",
+        "gesture": "none",
+        "timing": "normal"
+      },
+      {
+        "role": "boke",
+        "text": "もちろんです！お客さんが来たら「いらっしゃいませ〜」って言って",
+        "expression": "happy",
+        "gesture": "wave",
+        "timing": "normal"
+      },
+      {
+        "role": "tsukkomi",
+        "text": "まあ最初は慣れんもんや。どんなミスしたんや？",
+        "expression": "neutral",
+        "gesture": "none",
+        "timing": "normal"
+      },
+      {
+        "role": "tsukkomi",
+        "text": "うん、当たり前やな",
+        "expression": "neutral",
+        "gesture": "none",
+        "timing": "normal"
+      },
+      {
+        "role": "boke",
+        "text": "お客さんが100円のパン買いに来たんですけど、間違えてレジに「1000万円」って打っちゃって",
+        "expression": "embarrassed",
+        "gesture": "none",
+        "timing": "normal"
+      },
+      {
+        "role": "boke",
+        "text": "商品をスキャンして「ピッ」って鳴らして",
+        "expression": "happy",
+        "gesture": "point",
+        "timing": "normal"
+      },
+      {
+        "role": "tsukkomi",
+        "text": "そうそう、基本やな",
+        "expression": "neutral",
+        "gesture": "none",
+        "timing": "normal"
+      },
+      {
+        "role": "tsukkomi",
+        "text": "桁が違いすぎるわ！どうやったらそんな間違いするねん！",
+        "expression": "surprised",
+        "gesture": "point",
+        "timing": "fast"
+      },
+      {
+        "role": "boke",
+        "text": "でもお客さんがお金出してきたから、レジに500円玉入れようとしたら入らないんですよ",
+        "expression": "confused",
+        "gesture": "none",
+        "timing": "slow"
+      },
+      {
+        "role": "tsukkomi",
+        "text": "え？500円玉が入らない？",
+        "expression": "confused",
+        "gesture": "none",
+        "timing": "normal"
+      },
+      {
+        "role": "boke",
+        "text": "それでお客さんが『高すぎる』って言うから、『すみません、半額にします』って500万円にしました",
+        "expression": "neutral",
+        "gesture": "none",
+        "timing": "normal"
+      },
+      {
+        "role": "boke",
+        "text": "だからお札のところに無理やり押し込んだんです",
+        "expression": "neutral",
+        "gesture": "point",
+        "timing": "normal"
+      },
+      {
+        "role": "tsukkomi",
+        "text": "まだ高いわ！なんで割り算するねん！ていうか計算おかしいやろ！",
+        "expression": "angry",
+        "gesture": "slap",
+        "timing": "fast"
+      },
+      {
+        "role": "tsukkomi",
+        "text": "ちょっと待て！お客さんが出したお金をレジに入れるんやない！",
+        "expression": "surprised",
+        "gesture": "slap",
+        "timing": "fast"
+      },
+      {
+        "role": "boke",
+        "text": "え？じゃあどうするんですか？",
+        "expression": "confused",
+        "gesture": "none",
+        "timing": "normal"
+      },
+      {
+        "role": "boke",
+        "text": "あ、そうそう！次のお客さんはもっと大変でした",
+        "expression": "happy",
+        "gesture": "wave",
+        "timing": "normal"
+      },
+      {
+        "role": "tsukkomi",
+        "text": "お客さんからお金もらって、お釣り渡すんや！",
+        "expression": "angry",
+        "gesture": "point",
+        "timing": "fast"
+      },
+      {
+        "role": "tsukkomi",
+        "text": "まだあるんかい...",
+        "expression": "confused",
+        "gesture": "none",
+        "timing": "slow"
+      },
+      {
+        "role": "boke",
+        "text": "あー！そういうことか！だから次のお客さんの時は気をつけましたよ",
+        "expression": "happy",
+        "gesture": "none",
+        "timing": "normal"
+      },
+      {
+        "role": "tsukkomi",
+        "text": "よし、それでどうした？",
+        "expression": "neutral",
+        "gesture": "none",
+        "timing": "normal"
+      },
+      {
+        "role": "boke",
+        "text": "お弁当を温めてって言われたんで、レジの画面を触って『あっためモード』を探したんです",
+        "expression": "neutral",
+        "gesture": "point",
+        "timing": "normal"
+      },
+      {
+        "role": "boke",
+        "text": "1000円もらったから、レジから1000円出してお客さんに返しました",
+        "expression": "smug",
+        "gesture": "none",
+        "timing": "normal"
+      },
+      {
+        "role": "tsukkomi",
+        "text": "それは電子レンジやろ！レジで温められるか！",
+        "expression": "angry",
+        "gesture": "point",
+        "timing": "fast"
+      },
+      {
+        "role": "tsukkomi",
+        "text": "それお釣りやない！同じ金額返してどないすんねん！",
+        "expression": "angry",
+        "gesture": "slap",
+        "timing": "fast"
+      },
+      {
+        "role": "boke",
+        "text": "でも結局、レジの画面を30分間触り続けて、お弁当が冷めました",
+        "expression": "embarrassed",
+        "gesture": "shrug",
+        "timing": "slow"
+      },
+      {
+        "role": "boke",
+        "text": "でも喜んでましたよ。「ありがとう」って言って",
+        "expression": "happy",
+        "gesture": "none",
+        "timing": "normal"
+      },
+      {
+        "role": "tsukkomi",
+        "text": "冷めるどころの話やないやろ！お客さん帰ったやろ！",
+        "expression": "angry",
+        "gesture": "wave",
+        "timing": "fast"
+      },
+      {
+        "role": "tsukkomi",
+        "text": "そら喜ぶわ！タダで商品もらえたんやから！",
+        "expression": "angry",
+        "gesture": "point",
+        "timing": "fast"
+      },
+      {
+        "role": "boke",
+        "text": "あ、それと！お釣りの計算も間違えちゃって",
+        "expression": "confused",
+        "gesture": "none",
+        "timing": "normal"
+      },
+      {
+        "role": "boke",
+        "text": "それで店長に怒られちゃったんです",
+        "expression": "embarrassed",
+        "gesture": "none",
+        "timing": "slow"
+      },
+      {
+        "role": "tsukkomi",
+        "text": "お釣りまで...どんな間違いや？",
+        "expression": "confused",
+        "gesture": "none",
+        "timing": "pause"
+      },
+      {
+        "role": "tsukkomi",
+        "text": "当たり前や！で、ちゃんと教えてもらったんやろ？",
+        "expression": "neutral",
+        "gesture": "none",
+        "timing": "normal"
+      },
+      {
+        "role": "boke",
+        "text": "300円の商品に500円もらったんで、お釣りは『500引く300は...』って考えて",
+        "expression": "neutral",
+        "gesture": "point",
+        "timing": "slow"
+      },
+      {
+        "role": "tsukkomi",
+        "text": "200円やな",
+        "expression": "neutral",
+        "gesture": "none",
+        "timing": "normal"
+      },
+      {
+        "role": "boke",
+        "text": "はい。今度は完璧でした。300円の商品を買ったお客さんに",
+        "expression": "happy",
+        "gesture": "none",
+        "timing": "normal"
+      },
+      {
+        "role": "tsukkomi",
+        "text": "うん",
+        "expression": "neutral",
+        "gesture": "none",
+        "timing": "normal"
+      },
+      {
+        "role": "boke",
+        "text": "800円お返ししました！",
+        "expression": "happy",
+        "gesture": "wave",
+        "timing": "normal"
+      },
+      {
+        "role": "boke",
+        "text": "1000円もらったから、700円のお釣りを...",
+        "expression": "happy",
+        "gesture": "none",
+        "timing": "slow"
+      },
+      {
+        "role": "tsukkomi",
+        "text": "足してどないすんねん！赤字やんけ！",
+        "expression": "angry",
+        "gesture": "slap",
+        "timing": "fast"
+      },
+      {
+        "role": "tsukkomi",
+        "text": "おお、計算できてるやん",
+        "expression": "happy",
+        "gesture": "none",
+        "timing": "normal"
+      },
+      {
+        "role": "boke",
+        "text": "レジの700円ボタンを押しました",
+        "expression": "smug",
+        "gesture": "point",
+        "timing": "normal"
+      },
+      {
+        "role": "boke",
+        "text": "店長に怒られたんで、今度はちゃんとレジの機能を使おうと思って",
+        "expression": "embarrassed",
+        "gesture": "shrug",
+        "timing": "normal"
+      },
+      {
+        "role": "tsukkomi",
+        "text": "700円ボタンって何や！そんなボタンあるか！",
+        "expression": "surprised",
+        "gesture": "slap",
+        "timing": "fast"
+      },
+      {
+        "role": "tsukkomi",
+        "text": "それが普通や。で、どうしたんや？",
+        "expression": "neutral",
+        "gesture": "none",
+        "timing": "normal"
+      },
+      {
+        "role": "boke",
+        "text": "でも「700」って表示されてる部分を押したら、レジが「ガチャーン！」って開いて",
+        "expression": "confused",
+        "gesture": "none",
+        "timing": "normal"
+      },
+      {
+        "role": "tsukkomi",
+        "text": "それはお金の表示や！押したらあかん！",
+        "expression": "angry",
+        "gesture": "point",
+        "timing": "fast"
+      },
+      {
+        "role": "boke",
+        "text": "バーコードをピッピって読み取る機械ありますよね？あれでお客さんの額を読み取ろうとして",
+        "expression": "neutral",
+        "gesture": "point",
+        "timing": "normal"
+      },
+      {
+        "role": "tsukkomi",
+        "text": "人間にバーコードないやろ！何考えてんねん！",
+        "expression": "angry",
+        "gesture": "point",
+        "timing": "fast"
+      },
+      {
+        "role": "boke",
+        "text": "中からお金がバラバラバラーって飛び出してきて",
+        "expression": "surprised",
+        "gesture": "wave",
+        "timing": "fast"
+      },
+      {
+        "role": "tsukkomi",
+        "text": "レジ壊したんかい！",
+        "expression": "angry",
+        "gesture": "slap",
+        "timing": "fast"
+      },
+      {
+        "role": "boke",
+        "text": "『ピッピッ』って音がしないから、お客さんに『バーコード見えませんよ？』って言いました",
+        "expression": "confused",
+        "gesture": "none",
+        "timing": "normal"
+      },
+      {
+        "role": "boke",
+        "text": "お客さんもビックリして「きゃー！」って",
+        "expression": "surprised",
+        "gesture": "wave",
+        "timing": "fast"
+      },
+      {
+        "role": "tsukkomi",
+        "text": "お客さん困るやろ！ていうか恥ずかしいやろ！",
+        "expression": "angry",
+        "gesture": "wave",
+        "timing": "fast"
+      },
+      {
+        "role": "tsukkomi",
+        "text": "そらビックリするわ！",
+        "expression": "angry",
+        "gesture": "point",
+        "timing": "fast"
+      },
+      {
+        "role": "boke",
+        "text": "でも最後に一番ひどいミスをしちゃって...",
+        "expression": "embarrassed",
+        "gesture": "shrug",
+        "timing": "slow"
+      },
+      {
+        "role": "boke",
+        "text": "でも親切に一緒にお金拾ってくれて",
+        "expression": "happy",
+        "gesture": "bow",
+        "timing": "normal"
+      },
+      {
+        "role": "tsukkomi",
+        "text": "優しいお客さんやな...",
+        "expression": "confused",
+        "gesture": "shrug",
+        "timing": "slow"
+      },
+      {
+        "role": "tsukkomi",
+        "text": "まだあるんか...もう聞くのが怖いわ",
+        "expression": "confused",
+        "gesture": "none",
+        "timing": "pause"
+      },
+      {
+        "role": "boke",
+        "text": "それで「これ、私のお釣りですね」って全部持って帰っちゃいました",
+        "expression": "neutral",
+        "gesture": "none",
+        "timing": "normal"
+      },
+      {
+        "role": "boke",
+        "text": "レジを締める時間になったんで、『お疲れ様でした』ってレジに向かって言って、レジのふたを閉めました",
+        "expression": "neutral",
+        "gesture": "bow",
+        "timing": "normal"
+      },
+      {
+        "role": "tsukkomi",
+        "text": "全部て！それ店のお金も混じってるやろ！",
+        "expression": "angry",
+        "gesture": "slap",
+        "timing": "fast"
+      },
+      {
+        "role": "boke",
+        "text": "大丈夫です。ちゃんと領収書も渡しましたから",
+        "expression": "smug",
+        "gesture": "none",
+        "timing": "normal"
+      },
+      {
+        "role": "tsukkomi",
+        "text": "レジは人間やないんや！挨拶せんでええんや！",
+        "expression": "angry",
+        "gesture": "slap",
+        "timing": "fast"
+      },
+      {
+        "role": "tsukkomi",
+        "text": "何の領収書や！",
+        "expression": "angry",
+        "gesture": "point",
+        "timing": "fast"
+      },
+      {
+        "role": "boke",
+        "text": "「レジのお金一式」って書いて",
+        "expression": "happy",
+        "gesture": "none",
+        "timing": "normal"
+      },
+      {
+        "role": "boke",
+        "text": "でも次の日、レジが『おはようございます』って返事してくれませんでした",
+        "expression": "confused",
+        "gesture": "none",
+        "timing": "slow"
+      },
+      {
+        "role": "tsukkomi",
+        "text": "もうええわ！明日から来んでええ！",
+        "expression": "angry",
+        "gesture": "wave",
+        "timing": "fast"
+      },
+      {
+        "role": "boke",
+        "text": "ありがとうございましたー！",
+        "expression": "happy",
+        "gesture": "bow",
+        "timing": "normal"
+      },
+      {
+        "role": "tsukkomi",
+        "text": "ありがとうございましたー！",
+        "expression": "embarrassed",
+        "gesture": "bow",
+        "timing": "normal"
+      },
+      {
+        "role": "tsukkomi",
+        "text": "当たり前やろ！機械や機械！もうコンビニ辞めろ！",
+        "expression": "angry",
+        "gesture": "wave",
+        "timing": "fast"
+      },
+      {
+        "role": "boke",
+        "text": "はい...明日からは焼肉屋で働きます",
+        "expression": "embarrassed",
+        "gesture": "bow",
+        "timing": "normal"
+      },
+      {
+        "role": "tsukkomi",
+        "text": "そっちの方が危険やわ！もうええわ！",
+        "expression": "angry",
+        "gesture": "point",
+        "timing": "fast"
+      },
+      {
+        "role": "boke",
+        "text": "ありがとうございましたー！",
+        "expression": "happy",
+        "gesture": "bow",
+        "timing": "normal"
+      },
+      {
+        "role": "tsukkomi",
+        "text": "ありがとうございましたー！",
+        "expression": "confused",
+        "gesture": "bow",
+        "timing": "normal"
+      }
+    ],
+    "savedAt": "2026-03-08T14:25:30.843Z"
+  }
+]
