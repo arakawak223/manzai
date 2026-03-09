@@ -3,28 +3,29 @@
 import { useState, useEffect, useCallback, useRef } from "react";
 import { DialogueLine, PerformanceStatus } from "@/lib/manzai-types";
 
+// Pause AFTER TTS audio finishes before advancing to next line
 const PAUSE_AFTER_MS: Record<string, number> = {
-  fast: 300,
-  normal: 800,
-  slow: 1500,
-  pause: 2000,
+  fast: 100,
+  normal: 350,
+  slow: 800,
+  pause: 1200,
 };
 
 function getPostSpeechPause(line: DialogueLine): number {
-  return PAUSE_AFTER_MS[line.timing] ?? 800;
+  return PAUSE_AFTER_MS[line.timing] ?? 350;
 }
 
-// Fallback duration when TTS is disabled
+// Fallback duration when TTS is disabled (text display time)
 function getFallbackDuration(line: DialogueLine): number {
-  const base: Record<string, number> = {
-    fast: 1500,
-    normal: 3000,
-    slow: 4500,
-    pause: 2000,
+  // ~60ms per character is close to natural reading speed
+  const textDuration = line.text.length * 60;
+  const minDuration: Record<string, number> = {
+    fast: 800,
+    normal: 1200,
+    slow: 2500,
+    pause: 1800,
   };
-  const baseDuration = base[line.timing] ?? 3000;
-  const textFactor = Math.max(1, line.text.length * 80);
-  return Math.max(baseDuration, textFactor);
+  return Math.max(minDuration[line.timing] ?? 1200, textDuration);
 }
 
 export type SpeakFn = ((line: DialogueLine) => Promise<void>) | null;
@@ -39,18 +40,26 @@ export function usePerformance(
   const [status, setStatus] = useState<PerformanceStatus>("idle");
   const [currentIndex, setCurrentIndex] = useState(-1);
   const timerRef = useRef<ReturnType<typeof setTimeout> | null>(null);
-  const cancelRef = useRef(false);
   const speakFnRef = useRef(speakFn);
   speakFnRef.current = speakFn;
   const prefetchFnRef = useRef(prefetchFn);
   prefetchFnRef.current = prefetchFn;
+  const linesRef = useRef(lines);
+  linesRef.current = lines;
+
+  // Monotonically increasing ID to guard against StrictMode double-invoke
+  // and stale async callbacks. Each effect run gets a unique generation;
+  // only the latest generation is allowed to advance state.
+  const generationRef = useRef(0);
+
+  // Derived: does the current line exist in the array?
+  const hasCurrentLine = currentIndex >= 0 && currentIndex < lines.length;
 
   const clearTimer = useCallback(() => {
     if (timerRef.current) {
       clearTimeout(timerRef.current);
       timerRef.current = null;
     }
-    cancelRef.current = true;
   }, []);
 
   // Auto-start when lines arrive
@@ -61,35 +70,43 @@ export function usePerformance(
     }
   }, [lines.length, status]);
 
+  // Finish detection: stream done and we've passed the last line
+  useEffect(() => {
+    if (
+      status === "performing" &&
+      currentIndex >= 0 &&
+      !hasCurrentLine &&
+      isStreamDone
+    ) {
+      setStatus("finished");
+    }
+  }, [status, currentIndex, hasCurrentLine, isStreamDone]);
+
   // Play current line
   useEffect(() => {
     if (status !== "performing") return;
-    if (currentIndex < 0) return;
+    if (!hasCurrentLine) return;
 
-    if (currentIndex >= lines.length) {
-      if (isStreamDone) {
-        setStatus("finished");
-      }
-      return;
-    }
+    // Claim a unique generation ID for this effect invocation
+    const gen = ++generationRef.current;
+    const isStale = () => generationRef.current !== gen;
 
-    cancelRef.current = false;
-    const line = lines[currentIndex];
+    const line = linesRef.current[currentIndex];
 
     const playLine = async () => {
       // Prefetch upcoming lines' audio
       if (prefetchFnRef.current) {
-        prefetchFnRef.current(lines, currentIndex);
+        prefetchFnRef.current(linesRef.current, currentIndex);
       }
 
       // Try TTS first
       if (speakFnRef.current) {
         await speakFnRef.current(line);
-        if (cancelRef.current) return;
+        if (isStale()) return;
         // Short pause after speech before next line
-        const pause = getPostSpeechPause(line);
+        const pauseMs = getPostSpeechPause(line);
         await new Promise<void>((resolve) => {
-          timerRef.current = setTimeout(resolve, pause);
+          timerRef.current = setTimeout(resolve, pauseMs);
         });
       } else {
         // No TTS - use text-based timing
@@ -99,20 +116,18 @@ export function usePerformance(
         });
       }
 
-      if (cancelRef.current) return;
+      if (isStale()) return;
       setCurrentIndex((prev) => prev + 1);
     };
 
     playLine();
 
     return () => {
-      cancelRef.current = true;
-      if (timerRef.current) {
-        clearTimeout(timerRef.current);
-        timerRef.current = null;
-      }
+      // Invalidate this generation so the async playLine stops
+      generationRef.current++;
+      clearTimer();
     };
-  }, [status, currentIndex, lines, isStreamDone]);
+  }, [status, currentIndex, hasCurrentLine, clearTimer]);
 
   const play = useCallback(() => {
     if (status === "paused") {

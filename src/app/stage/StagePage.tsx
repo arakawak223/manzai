@@ -90,12 +90,24 @@ export default function StagePage({ scenario, onBack, replayLines }: StagePagePr
               onClick={tts.toggle}
               className={`rounded-md px-3 py-1 text-xs font-medium transition-colors ${
                 tts.enabled
-                  ? "bg-emerald-700 text-emerald-100 hover:bg-emerald-600"
+                  ? tts.backend === "browser"
+                    ? "bg-yellow-700 text-yellow-100 hover:bg-yellow-600"
+                    : "bg-emerald-700 text-emerald-100 hover:bg-emerald-600"
                   : "bg-gray-700 text-gray-400 hover:bg-gray-600"
               }`}
-              title={tts.enabled ? "音声ON" : "音声OFF"}
+              title={
+                tts.enabled
+                  ? tts.backend === "browser"
+                    ? "Gemini TTS接続不可のためブラウザ音声で代替中"
+                    : "音声ON"
+                  : "音声OFF"
+              }
             >
-              {tts.enabled ? "🔊 音声ON" : "🔇 音声OFF"}
+              {tts.enabled
+                ? tts.backend === "browser"
+                  ? "⚠️ ブラウザ音声"
+                  : "🔊 音声ON"
+                : "🔇 音声OFF"}
             </button>
           </div>
         </div>

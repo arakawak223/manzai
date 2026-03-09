@@ -1,12 +1,32 @@
 import { NextRequest, NextResponse } from "next/server";
+import { existsSync, mkdirSync, readFileSync, writeFileSync } from "fs";
+import { createHash } from "crypto";
+import { join } from "path";
 
+// Use Pro TTS model - separate quota from Flash (100/day each)
 const GEMINI_TTS_URL =
-  "https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash-preview-tts:generateContent";
+  "https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-pro-preview-tts:generateContent";
 
 const VOICE_MAP: Record<string, string> = {
   boke: "Puck",
   tsukkomi: "Kore",
 };
+
+const CACHE_DIR = join(process.cwd(), "data", "tts-cache");
+
+// Ensure cache directory exists
+try {
+  if (!existsSync(CACHE_DIR)) {
+    mkdirSync(CACHE_DIR, { recursive: true });
+  }
+} catch {
+  // ignore - will fall back to no cache
+}
+
+function cacheFilePath(key: string): string {
+  const hash = createHash("sha256").update(key).digest("hex").slice(0, 16);
+  return join(CACHE_DIR, `${hash}.wav`);
+}
 
 function pcmToWav(pcmBase64: string): Buffer {
   const pcm = Buffer.from(pcmBase64, "base64");
@@ -36,9 +56,8 @@ function pcmToWav(pcmBase64: string): Buffer {
   return wav;
 }
 
-// In-memory cache
-const audioCache = new Map<string, Buffer>();
-const MAX_CACHE = 200;
+// Track 429 state to avoid hammering the API
+let quotaExhaustedUntil = 0;
 
 export async function POST(request: NextRequest) {
   const apiKey = process.env.GEMINI_API_KEY;
@@ -49,94 +68,121 @@ export async function POST(request: NextRequest) {
     );
   }
 
-  const { text, role } = (await request.json()) as { text: string; role: string };
+  const { text, role } = (await request.json()) as {
+    text: string;
+    role: string;
+  };
   if (!text || !role) {
-    return NextResponse.json({ error: "text and role required" }, { status: 400 });
+    return NextResponse.json(
+      { error: "text and role required" },
+      { status: 400 }
+    );
   }
 
   const voiceName = VOICE_MAP[role] || "Puck";
-  const cacheKey = `${voiceName}:${text}`;
+  const key = `${voiceName}:${text}`;
 
-  // Check cache
-  const cached = audioCache.get(cacheKey);
-  if (cached) {
-    return new Response(new Uint8Array(cached), {
-      headers: {
-        "Content-Type": "audio/wav",
-        "Cache-Control": "public, max-age=3600",
-      },
-    });
-  }
-
-  // Single attempt with one retry on 429
-  for (let attempt = 0; attempt < 2; attempt++) {
-    try {
-      const response = await fetch(`${GEMINI_TTS_URL}?key=${apiKey}`, {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({
-          contents: [
-            { parts: [{ text: `Say in Japanese: ${text}` }] },
-          ],
-          generationConfig: {
-            responseModalities: ["AUDIO"],
-            speechConfig: {
-              voiceConfig: {
-                prebuiltVoiceConfig: { voiceName },
-              },
-            },
-          },
-        }),
-      });
-
-      if (response.status === 429) {
-        if (attempt === 0) {
-          console.warn("TTS 429, retrying in 5s...");
-          await new Promise((r) => setTimeout(r, 5000));
-          continue;
-        }
-        return NextResponse.json(
-          { error: "rate_limited", retryAfter: 10 },
-          { status: 429 }
-        );
-      }
-
-      if (!response.ok) {
-        const errBody = await response.text();
-        console.error("Gemini TTS error:", response.status, errBody);
-        return NextResponse.json(
-          { error: `TTS API error: ${response.status}` },
-          { status: response.status }
-        );
-      }
-
-      const data = await response.json();
-      const audioBase64 = data?.candidates?.[0]?.content?.parts?.[0]?.inlineData?.data;
-      if (!audioBase64) {
-        console.error("No audio in response:", JSON.stringify(data).slice(0, 300));
-        return NextResponse.json({ error: "No audio data" }, { status: 500 });
-      }
-
-      const wav = pcmToWav(audioBase64);
-
-      // Cache
-      if (audioCache.size >= MAX_CACHE) {
-        const firstKey = audioCache.keys().next().value;
-        if (firstKey) audioCache.delete(firstKey);
-      }
-      audioCache.set(cacheKey, wav);
-
+  // 1. Check persistent file cache
+  const filePath = cacheFilePath(key);
+  try {
+    if (existsSync(filePath)) {
+      const wav = readFileSync(filePath);
       return new Response(new Uint8Array(wav), {
         headers: {
           "Content-Type": "audio/wav",
-          "Cache-Control": "public, max-age=3600",
+          "Cache-Control": "public, max-age=86400",
         },
       });
-    } catch (error) {
-      console.error("TTS fetch error:", error);
-      return NextResponse.json({ error: "TTS request failed" }, { status: 500 });
     }
+  } catch {
+    // cache miss, continue
   }
 
-  return NextResponse.json({ error: "TTS failed" }, { status: 500 });
+  // 2. If we know quota is exhausted, fail fast
+  if (Date.now() < quotaExhaustedUntil) {
+    return NextResponse.json(
+      { error: "quota_exhausted", retryAfter: Math.ceil((quotaExhaustedUntil - Date.now()) / 1000) },
+      { status: 429 }
+    );
+  }
+
+  // 3. Call Gemini TTS API
+  try {
+    const response = await fetch(`${GEMINI_TTS_URL}?key=${apiKey}`, {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({
+        contents: [{ parts: [{ text }] }],
+        generationConfig: {
+          responseModalities: ["AUDIO"],
+          speechConfig: {
+            voiceConfig: {
+              prebuiltVoiceConfig: { voiceName },
+            },
+          },
+        },
+      }),
+    });
+
+    if (response.status === 429 || response.status === 403) {
+      // Mark quota as exhausted - don't retry, save quota
+      const body = await response.text();
+      // Parse retry delay if available
+      const retryMatch = body.match(/retry in (\d+)h/i);
+      const hoursLeft = retryMatch ? parseInt(retryMatch[1]) : 1;
+      quotaExhaustedUntil = Date.now() + hoursLeft * 3600 * 1000;
+      console.warn(
+        `Gemini TTS quota exhausted, will skip API calls for ${hoursLeft}h`
+      );
+      return NextResponse.json(
+        { error: "quota_exhausted", retryAfter: hoursLeft * 3600 },
+        { status: 429 }
+      );
+    }
+
+    if (!response.ok) {
+      const errBody = await response.text();
+      console.error("Gemini TTS error:", response.status, errBody);
+      return NextResponse.json(
+        { error: `TTS API error: ${response.status}` },
+        { status: response.status }
+      );
+    }
+
+    const data = await response.json();
+    const audioBase64 =
+      data?.candidates?.[0]?.content?.parts?.[0]?.inlineData?.data;
+    if (!audioBase64) {
+      console.error(
+        "No audio in response:",
+        JSON.stringify(data).slice(0, 300)
+      );
+      return NextResponse.json(
+        { error: "No audio data" },
+        { status: 500 }
+      );
+    }
+
+    const wav = pcmToWav(audioBase64);
+
+    // Save to persistent cache
+    try {
+      writeFileSync(filePath, wav);
+    } catch {
+      // cache write failed, non-fatal
+    }
+
+    return new Response(new Uint8Array(wav), {
+      headers: {
+        "Content-Type": "audio/wav",
+        "Cache-Control": "public, max-age=86400",
+      },
+    });
+  } catch (error) {
+    console.error("TTS fetch error:", error);
+    return NextResponse.json(
+      { error: "TTS request failed" },
+      { status: 500 }
+    );
+  }
 }
